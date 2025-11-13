@@ -371,6 +371,12 @@ public class Main extends JFrame {
                 int Y = (int) Math.round(luma(r, g, b));
                 int v = (Y >= T) ? 255 : 0;
                 dst.setRGB(x, y, (a << 24) | (v << 16) | (v << 8) | v);
+
+                // 8 цветов
+                // int Rb = (r >= T) ? 255 : 0;
+                // int Gb = (g >= T) ? 255 : 0;
+                // int Bb = (b >= T) ? 255 : 0;
+                // dst.setRGB(x, y, (a << 24) | (Rb << 16) | (Gb << 8) | Bb);
             }
         }
         return dst;
